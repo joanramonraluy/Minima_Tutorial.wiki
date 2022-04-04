@@ -5,5 +5,6 @@ Utilitzarem d'exemple un client de Linux.
 [[https://github.com/minima-global/Minima/raw/master/jar/minima.jar][https://github.com/minima-global/Minima/raw/master/jar/minima.jar]]
 Ho podem fer des del terminal amb la comanda wget
 ![image](https://user-images.githubusercontent.com/21316338/161600355-ebf385e7-c992-40b7-bdc8-d35814b970f0.png)
+[[https://user-images.githubusercontent.com/21316338/161600355-ebf385e7-c992-40b7-bdc8-d35814b970f0.png]]
 
 2. A continuació ja podrem 
