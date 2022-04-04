@@ -1,0 +1,2 @@
+Per realitzar la instal·lació seguirem les [[https://docs.minima.global/docs/runanode/linux_desktop][instruccions]] que ens proporcionen els desenvolupadors de Minima.
+Utilitzarem d'exemple un client de Linux:
