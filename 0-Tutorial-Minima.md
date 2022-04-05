@@ -4,6 +4,5 @@ Aquest és l'Índex de continguts que treballarem:
 
 1. Introducció a Minima
 2. Instal·lació del node de Minima. 
-3. Programa de referits
-4. Primers paràmetres importants.
+3. Primers paràmetres importants.
 
