@@ -12,12 +12,15 @@ Ho podem fer des del terminal amb la comanda:
 
 A continuació i sense moure'ns del directori on hem fet la descàrrega, ja podrem executar el node per posar-lo en funcionament amb la següent comanda:
 
-*java -Xmx1G -jar minima.jar -rpcenable*
+*java -Xmx1G -jar minima.jar -rpcenable -clean*
 
+[[https://user-images.githubusercontent.com/21316338/161700433-19eff691-c5cd-4462-bf0f-fc1640fe5221.png]]
 
 Arribats a aquest punt ja tenim el node funcionant. 
 
 És important recordar que:
+- El proper cop que posem en marxa el node no caldrà afegir el paràmetre -clean
+- Que si tanquem el terminal (o el nostre ordinador activa l'estalvi de pantalla) el node deixarà de funcionar.
 
 
 
