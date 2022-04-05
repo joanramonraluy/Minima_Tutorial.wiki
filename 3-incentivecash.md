@@ -8,7 +8,8 @@ Això ho podem fer fent el registre a la seva web:
 
 ### Configureu el node
 Un cop heu fet el registre ens interessa copiar el "**INCENTIVE ID**" (que correspon al vostre identificador d'usuari per tots els nodes que tindreu).
-Aquesta dada la podem executar mitjançantincentive la comanda incentivecash de la següent forma:
+
+A continuació poseu en marxa el node, ja que aquesta dada l'haurem d'executar en el node mitjançant la comanda incentivecash de la següent forma:
 
 **incentivecash uid:xxx-xxx-xxx-xxx-xxx** (substituint les x per la dada que heu copiat del "**INCENTIVE ID**")
 
