@@ -1,9 +1,19 @@
 Per realitzar la instal·lació seguirem les [[https://docs.minima.global/docs/runanode/linux_desktop][instruccions]] que ens proporcionen els desenvolupadors de Minima.
 
-Utilitzarem d'exemple un client de Linux.
-1. En primer lloc ens descarregarem la darrera versió de Minima:
-[[https://github.com/minima-global/Minima/raw/master/jar/minima.jar][https://github.com/minima-global/Minima/raw/master/jar/minima.jar]]
-Ho podem fer des del terminal amb la comanda wget
+Utilitzarem d'exemple un escriptori de Linux.
+
+En primer lloc, ens descarregarem la darrera versió de Minima: [[https://github.com/minima-global/Minima/raw/master/jar/minima.jar][https://github.com/minima-global/Minima/raw/master/jar/minima.jar]]
+
+Ho podem fer des del terminal amb la comanda:
+
+*wget https://github.com/minima-global/Minima/raw/master/jar/minima.jar*
+
 [[https://user-images.githubusercontent.com/21316338/161600355-ebf385e7-c992-40b7-bdc8-d35814b970f0.png]]
 
-2. A continuació ja podrem 
+A continuació i sense moure'ns del directori on hem fet la descàrrega, ja podrem executar el node per posar-lo en funcionament amb la següent comanda:
+
+*java -Xmx1G -jar minima.jar -rpcenable*
+
+[[https://user-images.githubusercontent.com/21316338/161698564-cb2cd745-78a0-44b0-943d-1a947dce79f8.png]]
+
+
