@@ -14,6 +14,10 @@ A continuació i sense moure'ns del directori on hem fet la descàrrega, ja podr
 
 *java -Xmx1G -jar minima.jar -rpcenable*
 
-[[https://user-images.githubusercontent.com/21316338/161698564-cb2cd745-78a0-44b0-943d-1a947dce79f8.png]]
+
+Arribats a aquest punt ja tenim el node funcionant. 
+
+És important recordar que:
+
 
 
