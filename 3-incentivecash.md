@@ -6,7 +6,7 @@ Ho farem en 3 passos:
 Això ho podem fer fent el registre a la seva web:
 [https://incentivecash.minima.global/account/register](https://incentivecash.minima.global/account/register)
 
-### Configureu el nostre node
+### Configureu el node
 Un cop heu fet el registre ens interessa copiar el "**INCENTIVE ID**" (que correspon al vostre identificador d'usuari per tots els nodes que tindreu).
 Aquesta dada la podem executar mitjançantincentive la comanda incentivecash de la següent forma:
 
