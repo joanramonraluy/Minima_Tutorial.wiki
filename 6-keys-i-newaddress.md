@@ -1,9 +1,9 @@
-### keys
+# keys
 La comanda keys ens mostra les adreces del nostre node.
 
 ![](https://user-images.githubusercontent.com/21316338/161710017-91d07143-eddf-441b-9f11-7fdb48f11736.png)
 
-### newaddress
+# newaddress
 Tal com es pot comprovar en la captura anterior no tenim cap adreça associada al nostre node, ja que tot just l'acabem de crear. Però si volem, podem crear una nova adreça pel nostre node amb la comanda newaddress.
 
 ![](https://user-images.githubusercontent.com/21316338/161711069-5ae7dde1-1ed7-420b-8bce-3134ab3f7532.png)
